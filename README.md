@@ -1,196 +1,127 @@
-# 🎮 Maya - Le Jeu du NIRD
+# 🎮 Maya - The NIRD Game
 
-Un jeu éducatif développé avec **Godot Engine 3.x** pour promouvoir les logiciels libres, l'open source et le numérique responsable.
+In December 2025, my team and I participated in the Nuit de l'Info (Night of Computer Science). The concept is simple: we had one entire night to create a project based on a given theme. This year, the theme was about responsible digital technology, and more specifically about NIRD (Inclusive, Responsible and Sustainable Digital), a student collective that promotes free and open source software.
 
----
+We decided to create an educational video game to raise awareness about responsible digital technology issues. The idea was to make learning fun by creating an RPG where you have to convince a high school principal to adopt free software.
 
-## 📖 Synopsis
-
-Vous incarnez un membre du **NIRD** (Numérique Inclusif, Responsable et Durable), un collectif d'étudiants engagés dans la promotion des logiciels libres. Votre mission : convaincre le Directeur du lycée d'adopter les solutions open source dans l'établissement !
+**You can test the game here:** https://mayalabeille.vercel.app
 
 ---
 
-## 🎯 Objectif Principal
+## 🎯 The game concept
 
-**Convaincre le Directeur** d'adopter les logiciels libres et open source dans l'établissement scolaire.
+You play as a member of NIRD, and your mission is to convince the school's Principal to adopt free software in their institution. To succeed, you need to walk around the school, talk to different characters (teachers, students, system admin...) to learn arguments and accumulate knowledge.
 
-Pour y parvenir, vous devez :
-- 📚 **Apprendre** en parlant aux PNJ (professeurs, élèves, personnel)
-- 🧠 **Accumuler des connaissances** sur différents sujets
-- 💬 **Débloquer des arguments** pour le débat final avec le Directeur
-- 🎯 **Atteindre le seuil de conviction** requis (75% de connaissances)
+Once you have enough knowledge (75% minimum) and at least 2 unlocked topics, you can face the Principal in a final debate. Be careful, if you answer their questions incorrectly, they will "roast" you and you'll lose morale. If your morale drops to 0, it's game over!
 
 ---
 
-## 🕹️ Contrôles
+## 🕹️ How to play
 
-| Touche | Action |
-|--------|--------|
-| **Flèches directionnelles** | Se déplacer |
-| **E** | Interagir avec un PNJ / Objet |
-| **M** | Activer/Désactiver le son |
+The controls are simple:
+- **Arrow keys** to move
+- **E** to interact with characters and objects
+- **M** to enable/disable sound
 
----
-
-## 📊 Système de Jeu
-
-### Statistiques du Joueur
-
-| Stat | Description |
-|------|-------------|
-| ❤️ **Moral** | Vos points de vie (0-100). Si le moral tombe à 0, c'est Game Over ! |
-| 🧠 **Connaissance** | Votre niveau de savoir accumulé (0-100). Nécessaire pour convaincre le Directeur. |
-
-### Sujets à Débloquer
-
-En parlant aux différents PNJ, vous pouvez débloquer des sujets de connaissance :
-
-| Sujet | PNJ Source | Description |
-|-------|------------|-------------|
-| 📝 **Markdown** | Prof de Maths | Langage de balisage simple et pérenne |
-| 🔧 **La Forge** | Admin Système | Plateforme nationale pour l'éducation |
-| 🔒 **RGPD** | Admin Système | Protection des données personnelles |
-| 🐧 **Linux** | Admin Système | Système d'exploitation libre |
-| 🌱 **Écologie** | Élève Écolo | Impact environnemental du numérique |
-| 🇫🇷 **Souveraineté** | Élève Écolo | Indépendance numérique nationale |
-| ♻️ **Reconditionnement** | Quête Élève Écolo | Donner une seconde vie aux PC |
+You have two main stats to manage:
+- **❤️ Morale**: your health points (if it drops to 0, it's over)
+- **🧠 Knowledge**: your level of understanding (you need to reach 75% to convince the Principal)
 
 ---
 
-## 👥 Personnages (PNJ)
+## 👥 The characters
 
-### 🧑‍🏫 Prof de Maths
-Passionné par le Markdown, il vous apprendra les avantages de ce format de texte simple et écologique.
+In the school, you'll meet different characters who will teach you things:
 
-### 💻 Admin Système
-Expert technique qui vous parlera de la Forge nationale, du RGPD et de Linux. Indispensable pour les arguments techniques !
+**The Math Teacher** is passionate about Markdown. He'll explain why it's a simple, ecological, and sustainable text format.
 
-### 🌱 Élève Écolo
-Militant pour l'écologie numérique, il propose une quête de reconditionnement et vous sensibilise à l'impact environnemental.
+**The System Admin** is the school's technical expert. He'll tell you about the national Forge (an education platform), GDPR, and Linux. His arguments are essential for the final debate.
 
-### 👥 Fans de Windows
-Des élèves sceptiques qu'il faudra convaincre des bienfaits de l'open source.
+**The Eco Student** is committed to the environment. He'll raise your awareness about the ecological impact of digital technology and offer you a computer refurbishing quest. He also talks about digital sovereignty.
 
-### 👩‍💼 Femme Info
-Responsable informatique qui a des problèmes avec son PC. Peut-être pouvez-vous l'aider ?
+**The Windows Fans** are skeptical students. You'll need to convince them of the advantages of open source.
 
-### 🎩 M. le Directeur (Boss Final)
-Le sceptique ultime ! Il vous testera avec des questions difficiles et peut vous "roaster" si vous manquez de connaissances.
+**The IT Manager** is the person in charge of IT who has problems with her PC. Maybe you can help her?
+
+**The Principal** is the final boss. He'll test you with difficult questions and won't hesitate to roast you if you lack knowledge.
 
 ---
 
-## 🌱 Quête de Reconditionnement
+## 🌱 The refurbishing quest
 
-Une quête optionnelle en 4 étapes proposée par l'Élève Écolo :
+The Eco Student offers you an optional quest in 4 steps:
 
-| Étape | Description |
-|-------|-------------|
-| 📦 **1. Récupérer le PC** | Trouver un vieux PC dans la salle informatique |
-| 🔒 **2. Effacer les données** | Lancer un effacement sécurisé (respect RGPD) |
-| 🔧 **3. Réparer le PC** | Nettoyer et dépoussiérer l'ordinateur |
-| 📤 **4. Livrer le PC** | Donner le PC reconditionné à quelqu'un dans le besoin |
+1. **Retrieve an old PC** from the computer lab
+2. **Erase the data** securely (respecting GDPR)
+3. **Repair the PC** by cleaning and dusting it
+4. **Deliver the refurbished PC** to someone in need
 
-**Récompense** : +20 connaissances et sujet "Reconditionnement" débloqué !
+If you complete the quest, you gain +20 knowledge and unlock the "Refurbishing" topic for the final debate.
 
 ---
 
-## 💻 Interactions avec les Ordinateurs
+## 💻 Interactions with computers
 
-### Ordinateur Windows
-- Ouvrir le **Bloc-notes** pour lire des fichiers
-- Utiliser l'**Invite de commandes** (cmd)
-- Lire la **Lettre du NIRD** (votre mission)
-- Option secrète : Installer **Linux** ! 🐧
+In the game, you can use several computers:
 
-### Ordinateur Linux
-- Terminal Linux fonctionnel
-- Interface Ubuntu
+**Windows PCs** allow you to open Notepad to read files, use Command Prompt (cmd), and read the NIRD Letter that explains your mission. There's even a secret option to install Linux!
 
-### Vieux PC (Quête)
-- Mini-jeu de nettoyage/dépoussiérage
-- Affiche un BSOD (écran bleu) si pas en quête
+**Linux PCs** have a functional Ubuntu terminal.
+
+**The old PC** (for the quest) displays a blue screen (BSOD) if you're not doing the quest. Otherwise, you can play a cleaning mini-game.
 
 ---
 
-## ⚔️ Système de Combat (Dialogue)
+## ⚔️ The final debate with the Principal
 
-Le "combat" se fait par le dialogue avec le Directeur :
+The final "battle" takes place as a dialogue. The Principal asks you questions, and you must choose the right answers:
 
-- ✅ **Bonne réponse** : Gagne des points d'argument, augmente le combo
-- ❌ **Mauvaise réponse** : Perd du moral, le Directeur vous "roast"
-- 🔥 **Combo** : Enchaîner les bonnes réponses augmente vos gains
-- 💀 **Game Over** : Si le moral tombe à 0
+- If you answer correctly, you gain argument points and your combo increases
+- If you answer incorrectly, you lose morale and the Principal roasts you
+- Chaining correct answers increases your gains thanks to the combo system
+- If your morale drops to 0, it's game over
 
-### Conditions de Victoire
-
-Pour convaincre le Directeur, vous devez :
-- Avoir au moins **75% de connaissance**
-- Avoir débloqué au moins **2 sujets** différents
+To win, you must have at least 75% knowledge and have unlocked at least 2 different topics. Depending on your final score, you'll get different endings: total victory (the Principal is completely convinced), partial victory (they agree to try free software), or game over.
 
 ---
 
-## 🏆 Fins du Jeu
+## 🏆 The Nuit de l'Info challenges
 
-| Fin | Condition |
-|-----|-----------|
-| 🏆 **Victoire Totale** | Directeur complètement convaincu (score maximum) |
-| ✅ **Victoire Partielle** | Directeur convaincu d'essayer un logiciel libre |
-| 💀 **Game Over** | Moral à 0 - Le directeur vous a achevé |
+During the night, there were several challenges to complete. We chose two of them:
 
----
+**The "Chat'bruti" challenge**: we had to create a completely off-topic chatbot. To find it, you need to talk to Professor Jean-Michel Sagesse, at the bottom left of the map. Unlike other interactive elements that glow, he's well hidden!
 
-## 🛠️ Technologies Utilisées
-
-- **Godot Engine 3.x** - Moteur de jeu open source
-- **GDScript** - Langage de programmation
-- **Export HTML5** - Jouable dans le navigateur
+**The "Snake" challenge**: we had to hide a Snake game in our project. To access it, you need to go to the Principal's computer and enter the password "snake" (which you can find in the "secret" file on a library computer). Once logged in, go to Linux and you can play Snake.
 
 ---
 
-## 📁 Structure du Projet
+## 🎓 What you learn in the game
 
-```
-mayaGame/
-├── main.tscn          # Scène principale
-├── GameData.gd        # Données globales du jeu (stats, quêtes)
-├── Player.tscn/gd     # Joueur et déplacements
-├── DialogueUI.tscn/gd # Interface de dialogue
-├── Director.gd        # Boss final et ses dialogues
-├── NPC.gd            # Script générique PNJ
-├── [PNJ].gd          # Scripts spécifiques (AdminSys, ProfMaths, etc.)
-├── ComputerUI.tscn/gd # Interface ordinateur
-├── assets/           # Images et ressources
-└── sprite/           # Sprites des personnages
-```
+The game addresses several important topics:
+
+**Free and open source software** as alternatives to proprietary solutions. **GDPR and data protection** to understand the importance of privacy. **Digital ecology** and the environmental impact of computing. **Digital sovereignty** and France's technological independence. **Circular economy** with refurbishing and giving devices a second life. **Open formats** like Markdown for document sustainability.
 
 ---
 
-## 🎓 Thèmes Éducatifs Abordés
+## 🛠️ Technical aspects
 
-Ce jeu sensibilise aux thématiques suivantes :
+We developed the game with **Godot Engine 3.x**, an open source game engine (obviously!). The language used is GDScript, and we exported the game to HTML5 so it can be played directly in the browser.
 
-- 🆓 **Logiciels libres et open source** - Alternatives aux solutions propriétaires
-- 🔒 **RGPD et protection des données** - Importance de la vie privée
-- 🌍 **Écologie numérique** - Impact environnemental de l'informatique
-- 🇫🇷 **Souveraineté numérique** - Indépendance technologique
-- ♻️ **Économie circulaire** - Reconditionnement et seconde vie
-- 📝 **Formats ouverts** - Markdown et pérennité des documents
+The project is structured in a fairly classic way for a Godot game, with a main scene, scripts for NPCs, the player, dialogue and computer interfaces, and all the graphic assets.
 
 ---
 
-## 🚀 Lancer le Jeu
+## 📜 The team
 
-### Version Web
-Rendez-vous sur https://mayalabeille.vercel.app
+This project was created by:
+- Amine Belhaj
+- Alexandre Couton
+- Antoine Chamet
+- Bilal Kigmou
+- Luca Vallet
+- Simon Williams
+- Ziyad Bouqualba
 
----
+Project developed during the Nuit de l'Info 2025 on the theme of NIRD (Inclusive, Responsible and Sustainable Digital).
 
-## 📜 Crédits
-
-Développé dans le cadre d'un projet éducatif sur le numérique responsable.
-
-**Thème** : NIRD - Numérique Inclusif, Responsable et Durable
-
----
-
-*🐧 Vive le libre !*
+*🐧 Long live free software!*
